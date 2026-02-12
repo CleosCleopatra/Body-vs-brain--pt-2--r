@@ -1,4 +1,4 @@
-setwd("C:/Users/elsae/OneDrive - Chalmers/Chalmers/Stochastic/R")
+setwd("data/Stochastic/R")
 sleeptab <- read.table('sleeptab.dat', header=TRUE)
 attach(sleeptab) #attach the data
 
